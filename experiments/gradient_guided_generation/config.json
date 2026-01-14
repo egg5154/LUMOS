@@ -1,0 +1,16 @@
+{
+    "npops": 128, 
+    "num_latent_tokens": 16, 
+    "noffs": 1,
+    "random_seed": 42,
+    "dim_latent": 32,
+    "beam_size": 4,
+    "sampling_method": "beam",
+    "diffusion_config": {
+        "learning_rate": 1e-3,
+        "optimization_steps": 25,
+        "eq_steps": 10
+    },
+    "solvent": "CCO",
+    "prop_ranges": {}
+}

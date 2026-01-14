@@ -1,0 +1,32 @@
+{
+    "total_step": 30, 
+    "npops": 128, 
+    "num_latent_tokens": 16, 
+    "eq_steps": 10, 
+    "noffs": 8,
+    "random_seed": 42,
+    "dim_latent": 32,
+    "beam_size": 4,
+    "sampling_method": "beam",
+    "dit_config_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/config.pkl",
+    "dit_params_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/params_step1000000.pkl",
+    "vae_config_path": "/your/path/to/lumos/checkpoints/autoencoder/config.pkl",
+    "vae_params_path": "/your/path/to/lumos/checkpoints/autoencoder/params.pkl",
+    "alphabet_path": "/your/path/to/lumos/molsculptor/train/smiles_alphabet.pkl",
+    "init_frag_smiles": "c1ccc2[nH]cnc2c1",
+    "frag_anchor_idx": 5,
+    "init_core_smiles": "CCOC(=O)c1cc2c3ccccc3n(CC)c2cn1",
+    "core_anchor_idx": 18,
+    "solvent": "ClC(Cl)Cl",
+    "sa_threshold": 3.0,
+    "t_min": 140,
+    "t_max": 170,
+    "predictor_config_path": "/your/path/to/lumos/checkpoints/attentive_graph_predictor/config.pkl",
+    "predictor_params_path": "/your/path/to/lumos/checkpoints/attentive_graph_predictor/best_params.pkl",
+    "diffusion_config": {
+        "learning_rate": 0.001,
+        "optimization_steps": 50,
+        "eq_steps": 10
+    },
+    "prop_ranges": {}
+}

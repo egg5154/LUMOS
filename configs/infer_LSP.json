@@ -1,0 +1,9 @@
+{
+    "use_latent": true,
+    "use_unified": true,
+    "batch_size": 512,
+    "vae_config_path": "/your/path/to/lumos/checkpoints/autoencoder/config.pkl",
+    "vae_params_path": "/your/path/to/lumos/checkpoints/autoencoder/params.pkl",
+    "predictor_config_path": "/your/path/to/lumos/checkpoints/latent_surrogate_predictor_light/config.pkl",
+    "predictor_params_path": "/your/path/to/lumos/checkpoints/latent_surrogate_predictor_light/best_params.pkl"
+}

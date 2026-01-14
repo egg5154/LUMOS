@@ -1,0 +1,14 @@
+**/__pycache__
+**/__history__
+**checkpoints**
+**.vscode**
+**data**
+**/diffusion_evo_opt.pkl
+**/noising-denoising_test.pkl
+**/*.csv
+**/*.npz
+**/*.npy
+**/log.txt
+**/ris
+**/gau
+**/dropbox

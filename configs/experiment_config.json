@@ -1,0 +1,6 @@
+{
+    "dit_config_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/config.pkl",
+    "dit_params_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/params_step1000000.pkl",
+    "vae_config_path": "/your/path/to/lumos/checkpoints/autoencoder/config.pkl",
+    "vae_params_path": "/your/path/to/lumos/checkpoints/autoencoder/params.pkl"
+}

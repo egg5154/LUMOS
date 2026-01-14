@@ -1,0 +1,4 @@
+{
+    "predictor_config_path": "/your/path/to/lumos/checkpoints/hybrid_predictor/config.pkl",
+    "predictor_params_path": "/your/path/to/lumos/checkpoints/hybrid_predictor/best_params.pkl"
+}

@@ -1,0 +1,35 @@
+{
+    "global_config": {
+        "bf16_flag": true,
+        "dropout_flag": true,
+        "norm_small": 1e-06,
+        "norm_method": "layernorm"
+    },
+    "net_config": {
+        "use_solvent": true,
+        "graph_embedding": {
+            "atom_embedding": {
+                "n_atom_type": 64,
+                "n_formal_charge": 3,
+                "n_num_H": 5,
+                "n_aromaticity": 2,
+                "n_hybridization": 9,
+                "n_chiral": 4
+            },
+            "bond_embedding": {
+                "n_bond_type": 22,
+                "n_stereo": 7,
+                "n_conjugated": 3,
+                "n_in_ring": 3,
+                "n_graph_distance": 64
+            }
+        },
+        "sol_encoder": {
+            "hidden_dim": 256,
+            "activation": "relu",
+            "depth": 10,
+            "dropout_rate": 0.1
+        },
+        "readout": {}
+    }
+}

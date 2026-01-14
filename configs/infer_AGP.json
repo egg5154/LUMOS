@@ -1,0 +1,7 @@
+{
+    "use_latent": false,
+    "use_unified": true,
+    "batch_size": 512,
+    "predictor_config_path": "/your/path/to/lumos/checkpoints/attentive_graph_predictor/config.pkl",
+    "predictor_params_path": "/your/path/to/lumos/checkpoints/attentive_graph_predictor/best_params.pkl"
+}

@@ -1,0 +1,35 @@
+{
+    "total_step": 50, 
+    "npops": 128, 
+    "num_latent_tokens": 16, 
+    "eq_steps": 10, 
+    "noffs": 8,
+    "random_seed": 42,
+    "dim_latent": 32,
+    "beam_size": 4,
+    "sampling_method": "beam",
+    "dit_config_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/config.pkl",
+    "dit_params_path": "/your/path/to/lumos/checkpoints/diffusion_transformer/params_step1000000.pkl",
+    "vae_config_path": "/your/path/to/lumos/checkpoints/autoencoder/config.pkl",
+    "vae_params_path": "/your/path/to/lumos/checkpoints/autoencoder/params.pkl",
+    "alphabet_path": "/your/path/to/lumos/molsculptor/train/smiles_alphabet.pkl",
+    "init_smiles": "OC1=CC=C2C(OC(C3=C2C4=C(C(O)=O)C=CC=C4)=CC(C=C3)=O)=C1",
+    "substructure_smarts": "[#6]1~[#6]~[#6]~[#6]2~[#6]~[#6]3:[#6]:[#6]:[#6]:[#6]:[#6]:3~[*]~[#6]~2~[#6]~1",
+    "admet_cmd_path": "/your/path/to/admetai/bin/admet_predict",
+    "tolerance": {
+        "emi": 0.05,
+        "stokes": 0.05,
+        "brightness": 0.1
+    },
+    "t_min": 200,
+    "t_max": 220,
+    "predictor_config_path": "/your/path/to/lumos/checkpoints/latent_surrogate_predictor_light/config.pkl",
+    "predictor_params_path": "/your/path/to/lumos/checkpoints/latent_surrogate_predictor_light/best_params.pkl",
+    "diffusion_config": {
+        "learning_rate": 1e-4,
+        "optimization_steps": 50,
+        "eq_steps": 10
+    },
+    "solvent": "O",
+    "prop_ranges": {}
+}
