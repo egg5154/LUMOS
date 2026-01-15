@@ -180,8 +180,8 @@ def main(args):
     attn_weights, test_restore_loss, (test_pred, test_true) = eval(
         net_params, eval_data = pre_load_test_data, eval_data_size = test_data_loader.data_size)
     np.save(os.path.join(args.save_ckpt_path, 'attention_weights.npy'), attn_weights)
-    for k, v in test_restore_loss.items():
-        recoder.info(f'\t{k} restore test MSE: {v:.3f}')
+    # for k, v in test_restore_loss.items():
+    #     recoder.info(f'\t{k} restore test MSE: {v:.3f}')
     df = {
         'pred_' + k: v for k, v in test_pred.items()
     }

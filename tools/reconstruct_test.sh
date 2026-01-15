@@ -7,5 +7,5 @@ python -u $SCRIPT_DIR/reconstruct_test.py \
     --params_path $SCRIPT_DIR/../checkpoints/autoencoder/params.pkl \
     --alphabet_path $SCRIPT_DIR/../molsculptor/train/smiles_alphabet.pkl \
     --save_path $2 \
-    --device_batch_size 512
+    --device_batch_size 128
 exit

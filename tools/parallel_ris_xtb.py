@@ -87,6 +87,7 @@ def processing_main(args):
         for row in sub_df.itertuples():
             
             path_it = os.path.join(args.save_path, f'ris_{row.idx:05d}')
+            path_it = os.path.abspath(path_it)
             if os.path.exists(os.path.join(path_it, f'success.txt')): continue
             os.makedirs(path_it, exist_ok=True)
             os.chdir(path_it)
@@ -133,8 +134,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--data_path', type=str, help='Dataframe path to load smiles')
     parser.add_argument('--save_path', type=str, help='Path to save rdkit and tddft-ris calculation results') # abspath!
-    parser.add_argument('--node_id', type=int, required=True,)
-    parser.add_argument('--n_nodes', type=int, required=True,)
+    parser.add_argument('--node_id', type=int, required=True, help='The node id for current calculation')
+    parser.add_argument('--n_nodes', type=int, required=True, help='Total number of nodes in the calculation')
     args = parser.parse_args()
     
     t0 = datetime.datetime.now()
