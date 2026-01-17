@@ -124,9 +124,14 @@ The input TXT file must contain two columns (whitespace- or tab-separated), corr
 ```
 ### Physics-anchored property prediction
 
-To run the high-throughput TD-DFT pipeline, please switch to the GPU4PySCF environment:
+To run the high-throughput TD-DFT pipeline, please update the absolute path in [pyscf_python_path.json](tools/pyscf_python_path.json):
+```json
+{
+    "python_path": "/your/path/to/gpu4pyscf/bin/python"
+}
+```
+Then run the script [parallel_ris_xtb.py](tools/parallel_ris_xtb.py):
 ```bash
-conda activate gpu4pyscf
 python tools/parallel_ris_xtb.py --n_nodes 1 --node_id 0 --data_path /path/to/input.csv --save_path /path/to/save_dir/
 # expected output: /path/to/save_dir/ris_*
 ```
@@ -134,8 +139,6 @@ Note that the input CSV must contain columns `smiles`, `solvent` and `idx`:
 - `smiles`: SMILES of the fluorophores
 - `solvent`: SMILES of the solvent molecules (see the supported solvents are in [sol_name2smiles.json](tools/sol_name2smiles.json))
 - `idx`: user-defined integer IDs used to keep outputs in a consistent order
-
-For training/inference of the hybrid model, please **switch back to the LUMOS main environment**:
 
 To train the hybrid model, use the script [train_delta_learning.sh](scripts/train_delta_learning.sh).
 ```bash
