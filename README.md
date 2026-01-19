@@ -40,13 +40,13 @@ Training data and pretrained model checkpoints are hosted on Zenodo:
 
 ```bash
 # checkpoints
-curl -L -o checkpoints.zip https://zenodo.org/records/xxx/files/checkpoints.zip # ~350 MB
+curl -L -o checkpoints.zip https://zenodo.org/records/18295513/files/checkpoints.zip # ~324 MB
 unzip checkpoints.zip
 rm checkpoints.zip # optional
 
 # data
-curl -L -o data.zip https://zenodo.org/records/xxx/files/data.zip
-unzip data.zip # ~66 MB
+curl -L -o data.zip https://zenodo.org/records/18295513/files/data.zip # ~5.7 MB
+unzip data.zip
 rm data.zip # optional
 ```
 
