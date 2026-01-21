@@ -1,7 +1,7 @@
 # LUMOS
 This is the official code release for LUMOS, a data-physics dual-driven framework for fluorescent molecule design.
 
-Our paper: [*Title*](https://arxiv.org/).
+Our paper: [*Multi-objective fluorescent molecule design with a data-physics dual-driven generative framework*](https://arxiv.org/abs/2601.13564).
 
 <p align="center"><img src="figures/overview.png" width="100%"></p>
 
@@ -202,8 +202,16 @@ The full training pipeline including three steps:
 - Training diffusion transformer model: following [train_dit.sh](scripts/train_dit.sh)
 
 ## Citation
-```
-
+```bibtex
+@misc{li2026multiobjectivefluorescentmoleculedesign,
+      title={Multi-objective fluorescent molecule design with a data-physics dual-driven generative framework}, 
+      author={Yanheng Li and Zhichen Pu and Lijiang Yang and Zehao Zhou and Yi Qin Gao},
+      year={2026},
+      eprint={2601.13564},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2601.13564}, 
+}
 ```
 ## Contact
 For questions or further information, please contact [grlyh@pku.edu.cn](mailto:grlyh@pku.edu.cn).
