@@ -202,6 +202,7 @@ The full training pipeline including three steps:
 - Training diffusion transformer model: following [train_dit.sh](scripts/train_dit.sh)
 
 ## Citation
+When using LUMOS, please cite the associated manuscript:
 ```bibtex
 @misc{li2026multiobjectivefluorescentmoleculedesign,
       title={Multi-objective fluorescent molecule design with a data-physics dual-driven generative framework}, 
@@ -213,5 +214,10 @@ The full training pipeline including three steps:
       url={https://arxiv.org/abs/2601.13564}, 
 }
 ```
+The archived software release can be cited as:
+
+> Y. Li, *LUMOS v1.0.0*, Zenodo, 2026.  
+> DOI: https://doi.org/10.5281/zenodo.21447766
+
 ## Contact
 For questions or further information, please contact [grlyh@pku.edu.cn](mailto:grlyh@pku.edu.cn).
